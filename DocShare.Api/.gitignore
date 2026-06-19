@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+bin/
+obj/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# ASP.NET secrets
+appsettings.Development.json
+appsettings.json
+
+# Publish output
+publish/
+
+# Test results
+TestResults/
